@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corpus capture · Discourse Markers</title>
+<link href="review.css" rel="stylesheet">
+<script defer src="review.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#125d52"/><path fill="white" d="M9 13h8v8l-5 7H9l4-7H9zm14 0h8v8l-5 7h-3l4-7h-4z"/></svg><span>Discourse Markers</span></div>
+  <div class="bar tools"><span class="status" id="status" role="status"></span><button id="lang" lang="bn">বাংলা</button></div>
+</div></header>
+<main class="wrap">
+  <div class="heading"><h1 data-t="heading"></h1><p data-t="intro"></p></div>
+  <div id="error" class="error" role="alert" hidden></div>
+  <div id="success" role="status" hidden>
+    <strong id="saved"></strong> <span id="filepath"></span>
+  </div>
+  <div class="layout" id="editor">
+    <div class="left">
+      <section>
+        <div class="bar"><h2><span class="step">1</span><span data-t="source"></span></h2>
+        <button class="minor" id="paste" data-t="capture"></button></div>
+        <p class="hint" id="sourceNote" data-t="sourceNote"></p>
+        <div id="refBlock" hidden><span data-t="ref"></span><span id="url"></span></div>
+        <textarea id="raw" rows="11" spellcheck="false" autocomplete="off" dir="auto" aria-labelledby="sourceNote"></textarea>
+        <div class="bar"><button class="link" id="clear" data-t="clear"></button><button id="segment" class="primary" data-t="segment"></button></div>
+      </section>
+      <section>
+        <div class="fields"><label><span data-t="collector"></span><input id="collector" maxlength="24" spellcheck="false" autocomplete="off"></label>
+        <label><span data-t="group"></span><input id="group" maxlength="24" placeholder="G01" autocomplete="off" spellcheck="false"></label></div>
+        <p class="hint" data-t="codeNote"></p>
+        <p id="destination"></p>
+      </section>
+    </div>
+    <section class="review">
+      <div class="bar"><h2><span class="step">2</span><span data-t="review"></span><span id="count"></span></h2>
+      <button class="minor" id="add" data-t="add"></button></div>
+      <p class="hint" data-t="reviewNote"></p>
+      <details id="omitted" hidden><summary id="omittedTitle"></summary><pre id="skipped"></pre></details>
+      <div class="notice" id="warn" hidden></div>
+      <div id="empty"><strong data-t="empty"></strong><p data-t="emptyNote"></p></div>
+      <div id="parts"></div>
+      <div id="finish">
+        <label class="check"><input type="checkbox" id="confirm" checked disabled><span data-t="confirm"></span></label>
+        <div class="bar"><button id="undo" class="link" data-t="undo"></button><button class="primary" id="save" data-t="save" disabled></button></div>
+      </div>
+    </section>
+  </div>
+</main>
+</body></html>

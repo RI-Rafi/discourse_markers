@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Discourse Markers • Capture",
+  "description": "Review a manually copied discussion in English or Bengali and save the approved segments to a local CSV.",
+  "version": "1.1.2",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqdQA3q94A4OD97m2JhOZpkF7id7yvyE9Uw2yM4gpDXxK3aANR/cBi3ZA1UaoxmMRIupIP+59SEsOmyqNi/K+rsTLcPVbHU4xCoN8uMa8X8hvLkygvhzul9XnBx/gye6tcd/namDKwQtZ8j4M1mGAYq1GOKC/JWWuXepMwTEwUYWK7h8Zz7KtsP35j68CvVvz7fugnsSkwH+JN/1oL7MSCGTmDtcnADCIKqosoY+5uhE1uOP79YteJVqeU2uhkx/dDCsndWraJSAYwg65NEB2LazHZmu9E41L9pmA2w40dMdWLjEnDzJteJ30oTjHysKVxOA52miSMwrFFfBuGWP5+wIDAQAB",
+  "action": {"default_title": "Capture copied text"},
+  "background": {"service_worker": "worker.js"},
+  "permissions": ["activeTab", "clipboardRead", "nativeMessaging"],
+  "content_security_policy": {"extension_pages": "script-src 'self'; object-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'"}
+}

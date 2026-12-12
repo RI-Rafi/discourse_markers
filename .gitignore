@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.csv
+*.csv.*
+*.jsonl
+*.log
+.DS_Store
+data/
+private/
+
+# Local research material and development files
+/CAPTURE.md
+/tests/
+*.pdf
+*.zip
+*.xlsx
+*.tsv
+*.lock
+.env
+.env.*
+.vscode/
+.idea/
