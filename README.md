@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Discourse Markers Capture
 
 ## Load the extension
@@ -22,3 +23,6 @@
 7. Click **Save to CSV**. The extension displays the file location and clears the editor for your next capture.
 
 Find your CSV in the **DiscourseMarkers** folder inside your home folder. Each save adds rows to the same file. Close the CSV in Excel before saving again.
+=======
+
+>>>>>>> b4172cecaca1025a5028664c406c2ff16b85256b

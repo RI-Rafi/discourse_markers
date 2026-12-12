@@ -21,3 +21,4 @@ private/
 .env.*
 .vscode/
 .idea/
+README.md
