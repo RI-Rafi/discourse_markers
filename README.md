@@ -10,7 +10,8 @@
    - On macOS, open Terminal in the project folder and run `python3 -B setup_capture.py`.
 4. Open `chrome://extensions` in Chrome and turn on **Developer mode**.
 5. Click **Load unpacked** and select the **extension** folder inside the project.
-6. Open Chrome’s extensions menu and pin **Discourse Markers • Capture**.
+6. Open Chrome’s extensions menu and pin **Discourse Markers • Capture**.  
+7. **Remember to remove the extention after use as it might also copy passwords, texts that should not be included in the CSV file**
 
 ## Capture and save a discussion
 
@@ -23,6 +24,3 @@
 7. Click **Save to CSV**. The extension displays the file location and clears the editor for your next capture.
 
 Find your CSV in the **DiscourseMarkers** folder inside your home folder. Each save adds rows to the same file. Close the CSV in Excel before saving again.
-=======
-
->>>>>>> b4172cecaca1025a5028664c406c2ff16b85256b
