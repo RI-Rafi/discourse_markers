@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Collecting informal student chats • English and বাংলা</title>
+<style>
+:root{--ink:#1b3042;--teal:#12645f;--soft:#e6f2ee;--rule:#d6e1df;--muted:#485f6c;--paper:#fff;--accent:#8e431e;--sans:"Segoe UI","Nirmala UI",Arial,sans-serif;--serif:Georgia,"Nirmala UI",serif}
+*{box-sizing:border-box}
+html{scroll-padding:1rem;background:#f3f6f5}
+body{margin:0;font-family:var(--sans);color:var(--ink);line-height:1.55;font-size:16px}
+button,input{color:inherit;font:inherit}button,a{touch-action:manipulation}
+button{border:1px solid var(--rule);cursor:pointer;padding:.48em .93em;background:white;border-radius:8px;font-weight:600;font-size:.9rem}
+button:hover{background:var(--soft);border-color:#8dadaa}
+a{color:var(--teal);text-underline-offset:3px;text-decoration-thickness:1px}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #dc9245;outline-offset:3px}
+header{background:#fff;border-bottom:1px solid var(--rule)}
+header>div,.sheet,nav,footer{max-width:960px;margin:0 auto}
+header>div,.brand,.actions,.lang,.row,nav,.eyebrow{display:flex;align-items:center}
+header>div{justify-content:space-between;padding:16px 24px;gap:12px;flex-wrap:wrap}
+.brand{font-weight:700;gap:10px;letter-spacing:-.02em}
+.brand svg{width:37px;height:37px}
+.actions{gap:14px}.lang{background:#edf3f2;border-radius:9px;padding:3px;gap:2px}
+.lang button{background:none;border:none;padding:.36em 1em}
+.lang button[aria-pressed=true]{background:var(--teal);color:white}
+nav{gap:9px 24px;flex-wrap:wrap;font-weight:600;padding:23px 24px;font-size:.92rem}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+main{padding:0 18px}.sheet{background:white;margin-bottom:26px;border:1px solid var(--rule);border-radius:14px;padding:clamp(23px,5vw,62px) clamp(22px,6.1vw,76px)}
+.eyebrow{gap:.62rem;color:var(--teal);font-size:.81rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;margin-bottom:15px}
+.num{font-variant-numeric:tabular-nums;color:var(--accent)}
+h1,h2{font-family:var(--serif);font-weight:500;line-height:1.13;letter-spacing:-.032em;font-size:clamp(2rem,4.1vw,3.25rem);margin:0 0 15px;max-width:25ch;text-wrap:balance}
+h2{font-size:clamp(1.8rem,3.6vw,2.45rem);max-width:none}
+h3{font-size:1.19rem;line-height:1.35;margin:1.35em 0 .33em;font-weight:650;letter-spacing:-.012em}
+p{margin:0 0 .6em}p:last-child{margin-bottom:0}
+.lead{font-size:1.14em;color:var(--muted);margin:.3em 0 1em}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:19px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin:24px 0}
+.stats div{padding:0 10px 0 18px;border-left:1px solid var(--rule);font-size:.91em;color:var(--muted)}
+.stats div:first-child{border:none;padding-left:0}
+.stats b{display:block;font:normal 2rem/1.2 var(--serif);color:var(--teal);margin-bottom:.12em}
+.steps{list-style:none;counter-reset:step;padding:0;margin:14px 0}
+.steps li{counter-increment:step;padding-left:2.6em;margin:.85em 0;position:relative}
+.steps li:before{position:absolute;left:0;top:0;content:counter(step);font-size:.92em;border-radius:50%;width:1.9em;line-height:1.9;text-align:center;background:var(--soft);font-weight:700;color:var(--teal)}
+.rule{border-top:1px solid var(--rule);margin-top:1.25em;padding-top:1em}
+.note{font-size:.94em;color:var(--muted)}.note strong{color:var(--teal)}
+.row{justify-content:space-between;gap:8px;margin:1.4em 0 .5em;break-after:avoid}
+.row h3{margin:0}.copy{color:var(--teal);font-size:.85rem;white-space:nowrap;flex-shrink:0}
+.sample{user-select:text;overflow-wrap:anywhere}.var{background:#fff1dc;color:#78401e;padding:0 2px}
+details{background:#f0f7f5;border-radius:10px;padding:14px 20px;margin:1.15em 0}
+summary{cursor:pointer;color:var(--teal);font-weight:600}details[open] summary{margin-bottom:.8em}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;margin:1em 0}
+label{font-size:.9rem;font-weight:600}input{padding:8px;border-radius:5px;border:1px solid #b5cbc7;width:100%;background:#fff;display:block;font-weight:400;margin-top:.3em}
+.format{background:#f2f7f6;padding:18px 22px;margin:.7em 0;border-radius:8px;font-variant-numeric:tabular-nums;white-space:pre-wrap;line-height:1.65}
+table{width:100%;border-collapse:collapse;margin:1.2em 0;table-layout:fixed;font-size:.95em}
+th,td{text-align:left;padding:11px 12px;vertical-align:top;border:1px solid var(--rule);overflow-wrap:anywhere}
+th{background:var(--soft);font-weight:650;color:#114843}td:first-child,th:first-child{width:12%;text-align:center;font-variant-numeric:tabular-nums}td:nth-child(2),th:nth-child(2){width:34%}
+tr:nth-child(odd) td{background:#fafcfb}
+td b{color:var(--teal)}
+.refs{padding-left:1.35em;font-size:.92em;margin:8px 0 0}.refs li{margin-top:.4em}
+footer{padding:2px 20px 40px;font-size:.9em;text-align:center;color:var(--muted)}
+#live{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:white;padding:12px 20px;border-radius:9px;max-width:94vw;font-weight:500;z-index:2}#live:empty{display:none}
+:lang(bn){letter-spacing:normal}html[lang=bn] body{font-size:17px;line-height:1.63}
+html[lang=bn] h1,html[lang=bn] h2{font-size:clamp(1.9rem,3.6vw,2.65rem);line-height:1.34;max-width:none;font-weight:600}
+html[lang=bn] h2{font-size:clamp(1.65rem,3.1vw,2.15rem)}
+html[lang=bn] .eyebrow{font-size:.97rem}
+@media(max-width:660px){
+header>div{padding:15px 18px}.actions{width:100%;justify-content:space-between}
+main{padding:0 8px}.sheet{margin-bottom:14px}nav{padding:16px 18px;gap:6px 18px;font-size:.86rem}
+.stats{grid-template-columns:1fr 1fr;gap:15px}.stats div:nth-child(3){border:0;padding-left:0}
+.grid{grid-template-columns:1fr}.row{align-items:flex-start}.copy{padding:6px 9px}.steps li{padding-left:2.15em}table{font-size:.86em}
+th,td{padding:6px}td:first-child,th:first-child{width:14%}.format{padding:12px}details{padding:13px}.lead{font-size:1.04em}
+}
+@page{size:A4;margin:15mm 18mm}
+@media print{
+html,body{background:white!important}
+header,nav,details,button,.noprint,footer,#live{display:none!important}
+body,html[lang=bn] body{font-size:10.7pt;line-height:1.4;color:#172c39}html[lang=bn] body{font-size:11pt;line-height:1.47}html[lang=bn] #share{font-size:10.8pt;line-height:1.44}
+main{padding:0}.sheet{margin:0;padding:0;border:none;break-before:page;max-width:none}.sheet:first-child{break-before:auto}
+h1,html[lang=bn] h1{font-size:25pt;max-width:100%}h2,html[lang=bn] h2{font-size:22pt}h3{font-size:12.4pt;margin:1em 0 .27em}
+h1,h2{margin-bottom:8pt}.eyebrow{margin-bottom:9pt;font-size:9pt}.lead{font-size:1.08em}
+.stats{margin:12pt 0;padding:10pt 0;grid-template-columns:repeat(4,1fr)}
+.stats b{font-size:20pt}.row{margin:11pt 0 4pt}.rule{margin-top:10pt;padding-top:9pt}
+.steps li{margin:8pt 0}.format{padding:7pt 12pt;font-size:10.4pt;line-height:1.38}
+td,th{padding:6pt}tr,.row,h3,p,li,.format{break-inside:avoid}
+.refs{font-size:.93em}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<header><div>
+<div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M3 7Q3 3 7 3H26Q30 3 30 7V19Q30 23 26 23H13L5 29V23Q3 22 3 19Z" fill="#146961"/><path d="M13 20Q13 16 17 16H34Q38 16 38 20V30Q38 34 34 34V39L27 34H17Q13 34 13 30Z" fill="#e9ad76" stroke="#fff" stroke-width="2"/><path d="M10 10H22M20 25H30" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg><span id="brand"></span></div>
+<div class="actions"><div class="lang" role="group" aria-label="Language · ভাষা"><button lang="en" data-lang="en">English</button><button lang="bn" data-lang="bn">বাংলা</button></div><button id="print"></button></div>
+</div></header>
+<nav></nav><main></main><footer></footer>
+<div id="live" role="status" aria-live="polite"></div>
+<noscript>Enable JavaScript in your browser to switch between English and Bengali and view the guide. এই নির্দেশিকা দেখতে ব্রাউজারে জাভাস্ক্রিপ্ট চালু করুন।</noscript>
+<script>
+'use strict';
+let lang='en',timer;
+const text=(a,b)=>lang==='en'?a:b;
+const items=[
+['who','Researcher and university','গবেষকের নাম ও বিশ্ববিদ্যালয়'],['app','Selected chat app','নির্বাচিত চ্যাট অ্যাপ'],
+['contact','Private contact for the researcher','গবেষকের সঙ্গে ব্যক্তিগত যোগাযোগের উপায়'],
+['ethics','Independent contact for concerns','অভিযোগ জানানোর স্বাধীন যোগাযোগের ঠিকানা'],
+['submit','Approved private submission method','অনুমোদিত জমা দেওয়ার নিরাপদ মাধ্যম'],
+['readers','Who can read the excerpts','কারা কথোপকথনের অংশ পড়তে পারবেন'],
+['where','Secure storage location','তথ্য রাখার সুরক্ষিত স্থান'],
+['deletion','Deletion date for study files','গবেষণার ফাইল মুছে ফেলার তারিখ'],
+['until','Withdrawal deadline','সম্মতি প্রত্যাহারের শেষ তারিখ'],
+['audience','Who may read the thesis','কারা থিসিসটি পড়তে পারবেন'],
+['payment','Payment terms, e.g. no payment is offered','সম্মানী দেওয়া হবে কি না']
+];
+const values={en:{},bn:{}};
+const slot=key=>'<span data-key="'+key+'" class="var"></span>';
+const link=(url,name)=>'<a rel="noreferrer" target="_blank" href="'+url+'">'+name+'</a>';
+const heading=(id,en,bn)=>'<div class="row"><h3>'+text(en,bn)+'</h3><button class="copy" data-copy="'+id+'" aria-label="'+text('Copy ','কপি করুন • ')+text(en,bn)+'">'+text('Copy text','কপি করুন')+'</button></div>';
+const strap=(n,a,b)=>'<div class="eyebrow"><span class="num">'+text('0'+n,'০'+['','১','২','৩','৪'][n])+'</span> / '+text(a,b)+'</div>';
+function render(){
+const t=text, v=slot;
+document.documentElement.lang=lang;
+document.title=t('Collecting informal student chats','শিক্ষার্থীদের অনানুষ্ঠানিক চ্যাট সংগ্রহ');
+document.querySelectorAll('[data-lang]').forEach(btn=>btn.setAttribute('aria-pressed',String(lang===btn.dataset.lang)));
+document.querySelector('#brand').textContent=t('Discourse markers','ডিসকোর্স মার্কার');
+document.querySelector('#print').textContent=t('Print guide','প্রিন্ট করুন');
+document.querySelector('nav').innerHTML=['plan','consent','share','review'].map((id,i)=>'<a href="#'+id+'">'+t(['Collection plan','Invitation and consent','Submission guide','Pilot review'][i],['সংগ্রহের পরিকল্পনা','আমন্ত্রণ ও সম্মতি','জমা দেওয়ার নিয়ম','পাইলট পর্যালোচনা'][i])+'</a>').join('');
+document.querySelector('footer').textContent=t('This guide runs offline. It does not collect messages or save form entries.','এই নির্দেশিকা অফলাইনেও চলে। এটি কোনো মেসেজ সংগ্রহ করে না বা ফর্মের তথ্য সংরক্ষণ করে না।');
+document.querySelector('main').innerHTML=`
+<section class="sheet" id="plan">
+${strap(1,'Researcher guide','গবেষকের নির্দেশিকা')}
+<h1>${t('Collecting informal chats between university peers','সমবয়সী বিশ্ববিদ্যালয় শিক্ষার্থীদের অনানুষ্ঠানিক চ্যাট সংগ্রহ')}</h1>
+<p class="lead">${t('How do university students use discourse markers to shift topics, clarify what they mean or respond to a friend in English, Bengali or a mix of both?', 'বিশ্ববিদ্যালয়ের শিক্ষার্থীরা বন্ধুর সঙ্গে বাংলা, ইংরেজি বা দুই ভাষা মিলিয়ে চ্যাট করার সময় কীভাবে ডিসকোর্স মার্কার ব্যবহার করে প্রসঙ্গ বদলান, বক্তব্য স্পষ্ট করেন বা সাড়া দেন?')}</p>
+<div class="stats">
+<div><b>${t('3','৩')}</b>${t('pairs of students','জোড়া শিক্ষার্থী')}</div>
+<div><b>${t('2','২টি')}</b>${t('excerpts per pair','অংশ এক জোড়া থেকে')}</div>
+<div><b>${t('10','১০টি')}</b>${t('messages per excerpt','মেসেজ প্রতি অংশে')}</div>
+<div><b>${t('60','৬০টি')}</b>${t('messages if complete','মেসেজ সব মিলিয়ে')}</div>
+</div>
+<p class="note"><strong>${t('Pilot proposal.','প্রস্তাবিত পাইলট।')}</strong> ${t('Six students can test the procedure. Use what you learn to justify the size of the main study. All figures here are planning choices.','ছয়জন শিক্ষার্থীকে নিয়ে পদ্ধতিটি পরীক্ষা করে দেখুন। মূল গবেষণায় নমুনার আকার ঠিক করার সময় এই অভিজ্ঞতা কাজে লাগান। এখানে দেওয়া সংখ্যাগুলো প্রস্তাবমাত্র।')}</p>
+<h3>${t('Before you invite anyone','কাউকে আমন্ত্রণ জানানোর আগে')}</h3>
+<p>${t('Review the protocol and both languages of the consent materials with your supervisor. Follow your university’s ethics process and obtain any required clearance before recruitment, including the pilot. Fill in the study details in section 2.','তত্ত্বাবধায়কের সঙ্গে গবেষণাপদ্ধতি ও দুই ভাষার সম্মতিপত্র পর্যালোচনা করুন। পাইলটসহ যেকোনো পর্যায়ে অংশগ্রহণকারী খোঁজার আগে বিশ্ববিদ্যালয়ের গবেষণা নীতিমালা অনুসরণ করুন এবং প্রয়োজনীয় অনুমোদন নিন। ২ নম্বর অংশে গবেষণার তথ্য পূরণ করুন।')}</p>
+<h3>${t('How to recruit and sample','অংশগ্রহণকারী ও নমুনা নির্বাচন')}</h3>
+<ol class="steps">
+<li>${t('<strong>Define “similar age” in advance.</strong> One option is an age gap of up to two years. Both writers should confirm they were 18 or older and enrolled at university when they wrote the messages. Ask for confirmation only. Leave out birth dates and student IDs.','<strong>সমবয়সী কাদের বলবেন তা আগে ঠিক করুন।</strong> যেমন, বয়সের পার্থক্য সর্বোচ্চ দুই বছর। দুজনই নিশ্চিত করবেন যে মেসেজ লেখার সময় তাঁদের বয়স অন্তত ১৮ বছর ছিল এবং তাঁরা বিশ্ববিদ্যালয়ে পড়তেন। জন্মতারিখ বা শিক্ষার্থী আইডি নেওয়ার দরকার নেই।')}</li>
+<li>${t('<strong>Invite existing friends or classmates.</strong> Choose one chat app for the pilot. Circulate the invitation through different classes or student clubs. Let volunteers contact you privately. Include each person in one pair only. Exclude teacher–student and supervisory relationships.','<strong>পরিচিত বন্ধু বা সহপাঠী জোড়ায় জোড়ায় নিন।</strong> পাইলটের জন্য একটি চ্যাট অ্যাপ বাছুন। বিভিন্ন ক্লাস বা ক্লাবে আমন্ত্রণ পাঠান। আগ্রহীরা ব্যক্তিগতভাবে যোগাযোগ করবেন। একজনকে একটিমাত্র জোড়ায় রাখুন। শিক্ষক ও শিক্ষার্থী বা তত্ত্বাবধায়ক ও অধীনস্থের চ্যাট বাদ দিন।')}</li>
+<li>${t('<strong>Ask each person privately.</strong> Assign a pair code such as P01 and speaker codes A and B. Record consent separately from chat data. Request text only after both writers have independently agreed. If either declines, leave the pair out without saying who declined.','<strong>দুজনের সম্মতি আলাদাভাবে নিন।</strong> জোড়ার জন্য P01 এবং দুই লেখকের জন্য A ও B কোড দিন। সম্মতির রেকর্ড চ্যাট থেকে আলাদা রাখুন। দুজনেই স্বতন্ত্রভাবে রাজি হলে তবেই লেখা চাইবেন। কেউ রাজি না হলে জোড়াটি বাদ দিন। কে রাজি হননি তা গোপন রাখুন।')}</li>
+<li>${t('<strong>Sample by time.</strong> Use the first eligible ten-message stretch on each of the two most recent qualifying days in the 30 days before the invitation. Section 3 gives the exact rule. Accept every language mix and keep excerpts with zero markers.','<strong>সময় অনুযায়ী নমুনা বাছুন।</strong> আমন্ত্রণের আগের ৩০ দিনের মধ্যে সর্বশেষ যে দুই দিনে নিয়ম মেনে মেসেজ পাওয়া যায়, প্রতিদিনের প্রথম যোগ্য ১০টি পরপর মেসেজ নিন। বিস্তারিত নিয়ম ৩ নম্বর অংশে আছে। ভাষার মিশ্রণ যেমনই হোক, এমনকি কোনো মার্কার না থাকলেও অংশটি রাখুন।')}</li>
+</ol>
+<p class="rule note">${t('<strong>Protect natural wording.</strong> Share only the invitation, information, consent and submission text with participants. Keep the coding examples in section 4 for yourself. Showing marker lists could influence which messages people select.','<strong>স্বাভাবিক লেখার ধরন বজায় রাখুন।</strong> অংশগ্রহণকারীদের শুধু আমন্ত্রণ, গবেষণার তথ্য, সম্মতিপত্র ও জমা দেওয়ার নিয়ম পাঠান। ৪ নম্বর অংশের উদাহরণগুলো গবেষকের জন্য। আগে থেকেই মার্কারের তালিকা দেখালে তা মেসেজ বাছাইয়ে প্রভাব ফেলতে পারে।')}</p>
+</section>
+<section id="consent" class="sheet">
+${strap(2,'Participant materials','অংশগ্রহণকারীদের জন্য')}
+<h2>${t('Invitation and individual consent','আমন্ত্রণ ও ব্যক্তিগত সম্মতি')}</h2>
+<p class="note noprint">${t('These templates need local review. Complete the highlighted details in each language you will use. Send the information and consent questions privately to each volunteer.','এই খসড়াগুলো প্রতিষ্ঠানের নিয়ম অনুযায়ী যাচাই করুন। যে ভাষায় পাঠাবেন, সেই ভাষায় চিহ্নিত তথ্য পূরণ করুন। গবেষণার তথ্য ও সম্মতির প্রশ্নগুলো প্রত্যেককে ব্যক্তিগতভাবে পাঠান।')}</p>
+<details id="settings"><summary>${t('Fill in study details for the English templates','বাংলা খসড়ার জন্য গবেষণার তথ্য পূরণ করুন')}</summary>
+<p class="note">${t('Only enter study details. Entries stay in this tab until you reload or close it. Copy your completed text or print it before leaving.','শুধু গবেষণার তথ্য দিন। ট্যাব বন্ধ বা রিলোড করলে তথ্য মুছে যাবে। তার আগে পূরণ করা লেখা কপি বা প্রিন্ট করে নিন।')}</p>
+<div class="grid">${items.map(([key,a,b])=>'<label>'+t(a,b)+'<input type="text" autocomplete="off" data-edit="'+key+'"></label>').join('')}</div>
+<button id="clear">${t('Clear English details','বাংলা তথ্য মুছুন')}</button>
+</details>
+${heading('invite','Invitation','আমন্ত্রণবার্তা')}
+<div class="sample" id="invite"><p>${t('Hi! I’m '+v('who')+'. For my thesis, I’m studying how university friends use language in everyday chats. I’m looking for pairs of friends or classmates who are at most two years apart in age. You must both be current university students and have been at least 18 and enrolled when you wrote the messages.','হ্যালো! আমি '+v('who')+'। বিশ্ববিদ্যালয়পড়ুয়া বন্ধুরা দৈনন্দিন চ্যাটে কীভাবে ভাষা ব্যবহার করেন, তা নিয়ে আমি থিসিস করছি। এমন বন্ধু বা সহপাঠী খুঁজছি যাঁদের বয়সের পার্থক্য সর্বোচ্চ দুই বছর। দুজনকেই বর্তমানে বিশ্ববিদ্যালয়ে পড়তে হবে। মেসেজ লেখার সময়ও দুজনেরই বিশ্ববিদ্যালয়ে ভর্তি থাকা এবং বয়স অন্তত ১৮ বছর হওয়া জরুরি।')}</p>
+<p>${t('Each pair can share up to two short excerpts of ten messages each from a private chat on '+v('app')+'. English, বাংলা, Bengali in English letters and mixed writing are all welcome. Participation is voluntary. To learn more, each of you can contact me privately at '+v('contact')+'. Please wait before sending any chat text.','আপনারা দুজনে মিলে '+v('app')+' অ্যাপে আগের ব্যক্তিগত চ্যাট থেকে সর্বোচ্চ দুটি অংশ দিতে পারবেন। প্রতিটি অংশে থাকবে দশটি মেসেজ। বাংলা, ইংরেজি, ইংরেজি অক্ষরে লেখা বাংলা বা মিশ্র ভাষা সবই চলবে। অংশ নেওয়া সম্পূর্ণ স্বেচ্ছামূলক। বিস্তারিত জানতে দুজনেই আলাদাভাবে আমার সঙ্গে যোগাযোগ করুন এই ঠিকানায় '+v('contact')+'। এখনই কোনো চ্যাট পাঠাবেন না।')}</p></div>
+${heading('info','Study information','গবেষণার তথ্য')}
+<div class="sample" id="info">
+<p>${t('I will study the words and phrases you use to connect ideas, clarify a point or change the topic in chats. Allow about 15–20 minutes to select, edit out identifying details and review your excerpts together. Either of you may skip any exchange or decline without penalty. Participation has no effect on grades. For this study, '+v('payment')+'.','চ্যাটে ভাবনার যোগসূত্র তৈরি করতে, বক্তব্য স্পষ্ট করতে বা প্রসঙ্গ বদলাতে আপনারা কোন শব্দ বা বাক্যাংশ ব্যবহার করেন তা দেখব। দুজনে মিলে মেসেজ বাছাই, পরিচয় মুছে ফেলা ও যাচাই করতে আনুমানিক ১৫–২০ মিনিট লাগতে পারে। যে কেউ চ্যাটের কোনো অংশ বাদ দিতে বা গবেষণায় অংশ না নিতে পারেন। এতে কোনো অসুবিধায় পড়বেন না এবং পরীক্ষার ফলাফলেও প্রভাব পড়বে না। সম্মানী সংক্রান্ত তথ্য '+v('payment')+'।')}</p>
+<p>${t('Someone familiar with your writing might recognise it even after names are removed. Skip anything uncomfortable. Access to the submitted excerpts is limited to '+v('readers')+'. I will store coded text separately from consent and contact records in '+v('where')+' and delete study files by '+v('deletion')+'.','নাম মুছে ফেলার পরও পরিচিত কেউ লেখার ধরন দেখে আপনাকে চিনতে পারেন। অস্বস্তিকর অংশ বাদ দিন। জমা দেওয়া অংশ পড়তে পারবেন শুধু '+v('readers')+'। কোড দেওয়া লেখা, সম্মতির রেকর্ড ও যোগাযোগের তথ্য আলাদাভাবে রাখা হবে '+v('where')+'। গবেষণার ফাইল মুছে ফেলার তারিখ '+v('deletion')+'।')}</p>
+<p>${t('The thesis may be read by '+v('audience')+'. It will report overall findings. I will include a short quotation only if you both agree and approve the exact wording. You can take part without allowing quotes.','থিসিসটি পড়তে পারবেন '+v('audience')+'। এতে গবেষণার সামগ্রিক ফলাফল তুলে ধরা হবে। কোনো সংক্ষিপ্ত উদ্ধৃতি দেওয়ার আগে দুজনেরই অনুমতি নেব এবং ঠিক যে লেখাটি ছাপা হবে তা দুজনকেই দেখিয়ে সম্মতি নেব। উদ্ধৃতির অনুমতি না দিয়েও অংশ নেওয়া যাবে।')}</p>
+<p>${t('For questions or withdrawal, contact '+v('contact')+' with your pair code. Either person may withdraw the pair’s excerpts until '+v('until')+'. After that, removal may be impossible once results are combined. For independent advice or complaints, contact '+v('ethics')+'.','প্রশ্ন থাকলে বা সম্মতি প্রত্যাহার করতে চাইলে জোড়ার কোডসহ যোগাযোগ করুন '+v('contact')+'। যেকোনো একজনের অনুরোধে দুজনের চ্যাটই বাদ দেওয়া হবে। প্রত্যাহারের শেষ তারিখ '+v('until')+'। এরপর ফলাফল একত্র করা হলে আলাদাভাবে তথ্য সরানো সম্ভব নাও হতে পারে। নিরপেক্ষ পরামর্শ বা অভিযোগের জন্য যোগাযোগ করুন '+v('ethics')+'।')}</p></div>
+${heading('agree','Private reply from each student','প্রত্যেক শিক্ষার্থীর আলাদা উত্তর')}
+<div class="sample" id="agree">
+<p>${t('My pair and writer codes are ____ / ____. I have read the information and had the chance to ask questions. Please mark each answer separately.','আমার জোড়ার কোড ____ এবং লেখক কোড ____। আমি গবেষণার তথ্য পড়েছি এবং প্রশ্ন করার সুযোগ পেয়েছি। প্রতিটি প্রশ্নের উত্তর আলাদাভাবে দিন।')}</p>
+<p>${t('1. I meet the age, enrolment and peer criteria. [ Yes / No ]<br>2. I freely agree to the collection and analysis of the excerpts we both approve. [ Yes / No ]<br>3. I allow short quotes in the thesis, subject to my review of the wording. [ Yes / No ]','১। আমি বয়স, শিক্ষার্থী হিসেবে নিবন্ধন ও সমবয়সী হওয়ার শর্ত পূরণ করি। [ হ্যাঁ / না ]<br>২। দুজনের অনুমোদিত অংশ সংগ্রহ ও বিশ্লেষণে আমি স্বেচ্ছায় সম্মতি দিচ্ছি। [ হ্যাঁ / না ]<br>৩। চূড়ান্ত লেখা দেখে অনুমোদন দিলে থিসিসে সংক্ষিপ্ত উদ্ধৃতি ব্যবহারে আমি রাজি। [ হ্যাঁ / না ]')}</p>
+</div>
+</section>
+<section id="share" class="sheet">
+${strap(3,'Participant materials','অংশগ্রহণকারীদের জন্য')}
+<h2>${t('How to share a chat excerpt','চ্যাটের অংশ যেভাবে জমা দেবেন')}</h2>
+${heading('instructions','Instructions for both writers','দুই লেখকের জন্য নির্দেশনা')}
+<div id="instructions" class="sample">
+<p>${t('Wait for the researcher to confirm that both of you have agreed. Then work together on your own devices. You never need to send a screenshot, show your phone or export a full chat.','দুজনের সম্মতি পাওয়ার বিষয়টি গবেষক নিশ্চিত করা পর্যন্ত অপেক্ষা করুন। তারপর দুজনে নিজেদের ডিভাইসে কাজ করুন। স্ক্রিনশট পাঠানো, ফোন দেখানো বা পুরো চ্যাট ডাউনলোড করে দেওয়ার প্রয়োজন নেই।')}</p>
+<p>${t('<b>1. Pick the days.</b> Look at your one-to-one chat for the 30 days before you received the invitation. Start with the previous day and work backwards. Use the two most recent days that each have a suitable stretch of ten messages. Take at most one stretch per day.','<b>১। দিন বাছুন।</b> আমন্ত্রণ পাওয়ার আগের ৩০ দিনে শুধু আপনাদের দুজনের মধ্যে যে চ্যাট হয়েছে তা দেখুন। আমন্ত্রণের আগের দিন থেকে পেছনের দিকে যান। পরপর দশটি উপযুক্ত মেসেজ পাওয়া যায় এমন সর্বশেষ দুটি দিন বেছে নিন। এক দিন থেকে একটির বেশি অংশ নেবেন না।')}</p>
+<p>${t('<b>2. Start at the beginning of each day.</b> Take the first ten consecutive messages that form one informal exchange, include both writers and make sense together. Count each sent text or emoji message once. Skip a stretch if it contains a voice note, attachment, forwarded text, a copied post or a reply that needs missing context.','<b>২। প্রতিদিনের শুরু থেকে দেখুন।</b> একই অনানুষ্ঠানিক কথোপকথনের প্রথম এমন দশটি পরপর মেসেজ নিন যাতে দুজনের লেখাই আছে এবং পুরো কথাটা বোঝা যায়। আলাদাভাবে পাঠানো প্রতিটি লেখা বা ইমোজিকে একটি মেসেজ ধরুন। ভয়েস নোট, সংযুক্ত ফাইল, ফরোয়ার্ড করা লেখা, কপি করা পোস্ট বা আগের প্রসঙ্গ ছাড়া বোঝা যায় না এমন উত্তর থাকলে সেই অংশ বাদ দিন।')}</p>
+<p>${t('<b>3. Protect everyone’s privacy.</b> Either of you can skip an exchange for any reason. Leave out sensitive topics and private details about others. Try the next suitable stretch, keeping messages in order. If only one day qualifies, send one excerpt. If none qualify, you may stop. Please do not write new messages for the study.','<b>৩। সবার গোপনীয়তা রক্ষা করুন।</b> যে কেউ কারণ না জানিয়ে যেকোনো অংশ বাদ দিতে পারেন। সংবেদনশীল বিষয় ও অন্যের ব্যক্তিগত তথ্য এড়িয়ে চলুন। ক্রম ঠিক রেখে পরের উপযুক্ত অংশ দেখুন। এক দিনের লেখা পাওয়া গেলে একটিই পাঠান। একটিও না পেলে অংশ নেওয়া বন্ধ করতে পারেন। গবেষণার জন্য নতুন করে মেসেজ লিখবেন না।')}</p>
+<p>${t('<b>4. Copy the text as written.</b> Label the writers A and B consistently. Replace names, handles, phone numbers, precise places, links and identifying details with tags such as [NAME] or [PLACE]. Remove timestamps. Keep spelling, punctuation, line breaks, emoji and language switches. Do not translate or correct anything.','<b>৪। যেভাবে লেখা আছে সেভাবেই কপি করুন।</b> একই লেখকের জন্য প্রতিবার একই কোড A বা B ব্যবহার করুন। নাম, ইউজারনেম, ফোন নম্বর, নির্দিষ্ট স্থান, লিংক ও শনাক্ত করার মতো তথ্যের জায়গায় [নাম] বা [স্থান] জাতীয় চিহ্ন দিন। তারিখ ও সময় সরিয়ে ফেলুন। বানান, যতিচিহ্ন, লাইন ভাঙা, ইমোজি ও ভাষা বদল যেমন আছে তেমন রাখুন। অনুবাদ বা সংশোধন করবেন না।')}</p>
+<p>${t('<b>5. Review the final text together.</b> Only if both approve, one person should send a single copy through '+v('submit')+'. Use E1 for the more recent day and E2 for the other day. Number each message from 01 to 10, with the writer code beside it.','<b>৫। চূড়ান্ত লেখা একসঙ্গে যাচাই করুন।</b> দুজনে অনুমোদন করলে একজন মাত্র এক কপি জমা দিন এই মাধ্যমে '+v('submit')+'। সর্বশেষ দিনের জন্য E1 ও অন্য দিনের জন্য E2 লিখুন। প্রতিটি অংশের মেসেজ 01 থেকে 10 পর্যন্ত নম্বর দিয়ে পাশে লেখকের কোড দিন।')}</p>
+</div>
+${heading('format','Blank excerpt template','চ্যাট জমা দেওয়ার ছক')}
+<p class="note">${t('Copy once for each excerpt. Replace A/B with the writer of that message. A new number marks a new message, even when the same writer sends several in a row.','প্রতিটি অংশের জন্য ছকটি একবার করে কপি করুন। A/B থেকে সঠিক লেখকের কোডটি রাখুন। একই লেখক পরপর একাধিক মেসেজ পাঠালেও প্রতিটির জন্য আলাদা নম্বর দিন।')}</p>
+<div class="format sample" id="format">${t('Pair code ____     Excerpt ____     Broad topic (optional) ____','জোড়ার কোড ____     অংশ ____     সাধারণ বিষয় (ঐচ্ছিক) ____')}<br>${Array.from({length:10},(_,i)=>String(i+1).padStart(2,'0')+'    A/B    ____').join('<br>')}</div>
+</section>
+<section id="review" class="sheet">
+${strap(4,'Researcher guide','গবেষকের নির্দেশিকা')}
+<h2>${t('What to look for in the pilot','পাইলটে যা যাচাই করবেন')}</h2>
+<p>${t('Read the surrounding messages before counting a marker. Keep a copy of the submitted, de-identified wording unchanged. Put translations, standardised spellings and your interpretation in separate fields.','মার্কার গণনার আগে আশপাশের মেসেজ পড়ুন। পরিচয় মুছে জমা দেওয়া মূল লেখার একটি কপি অপরিবর্তিত রাখুন। অনুবাদ, প্রমিত বানান ও আপনার ব্যাখ্যা আলাদা ঘরে রাখুন।')}</p>
+<h3>${t('One word can do different jobs','একই শব্দের ভিন্ন কাজ')}</h3>
+<p class="note">${t('Invented examples for practice only. The two exchanges below are separate. Exclude them from the thesis data.','শুধু অনুশীলনের জন্য বানানো দুটি আলাদা কথোপকথন। এগুলো গবেষণার উপাত্তে যোগ করবেন না।')}</p>
+<table><thead><tr><th scope="col">${t('ID','কোড')}</th><th scope="col">${t('Message','মেসেজ')}</th><th scope="col">${t('Possible interpretation in context','প্রসঙ্গ অনুযায়ী সম্ভাব্য ব্যাখ্যা')}</th></tr></thead><tbody>
+<tr><td>1A</td><td lang="bn">কাল আসবি?</td><td>${t('A asks whether B will come tomorrow.','A জানতে চাইছেন B কাল আসবেন কি না।')}</td></tr>
+<tr><td>1B</td><td lang="bn">আসব। <b>মানে</b>, ক্লাস শেষ হলে আসব।</td><td>${t('B adds a condition to the first answer. Here মানে introduces a clarification.','B প্রথম উত্তরটি আরও স্পষ্ট করছেন। এখানে মানে দিয়ে ব্যাখ্যা শুরু হয়েছে।')}</td></tr>
+<tr><td>2A</td><td lang="bn">deadline শব্দটার <b>মানে</b> কী?</td><td>${t('Here মানে is a noun meaning “meaning”. Exclude it from the marker count.','এখানে মানে বলতে শব্দের অর্থ বোঝায়। এটি বিশেষ্য। একে মার্কার হিসেবে গুনবেন না।')}</td></tr>
+<tr><td>2B</td><td lang="en">Last date. <b>By the way</b>, tui ki submit korchis?</td><td>${t('B answers, then moves to a related question. The English phrase signals a topic shift. The reply also contains Bengali in Latin letters.','B উত্তর দিয়ে সংশ্লিষ্ট আরেকটি প্রসঙ্গে যাচ্ছেন। ইংরেজি বাক্যাংশটি প্রসঙ্গ বদলের ইঙ্গিত দিচ্ছে। এখানে রোমান হরফে বাংলাও আছে।')}</td></tr>
+</tbody></table>
+<h3>${t('Keep two linked records','দুটি তালিকা রাখুন')}</h3>
+<p>${t('<b>Messages.</b> Give each message an ID such as P01-E1-03. Record writer A or B, original cleaned text, language (Bengali, English, mixed, other or unclear) and script (Bengali, Latin, both or neither). For example, <i>ami jabo</i> is Bengali in Latin script. Keep messages with no markers.','<b>মেসেজের তালিকা।</b> প্রতিটি মেসেজে P01-E1-03 এর মতো কোড দিন। লেখক A বা B, পরিচয়মুক্ত মূল লেখা, ভাষা (বাংলা, ইংরেজি, মিশ্র, অন্যান্য বা অস্পষ্ট) ও লিপি (বাংলা, রোমান, উভয় বা কোনোটিই নয়) লিখুন। যেমন, <i>ami jabo</i> রোমান হরফে লেখা বাংলা। মার্কার নেই এমন মেসেজও রাখুন।')}</p>
+<p>${t('<b>Marker occurrences.</b> For each candidate, record the message ID, exact form, position, function, contextual evidence and decision (include, exclude or uncertain). Give two markers in one message separate rows. Revisit uncertain cases with your supervisor using permitted examples.','<b>সম্ভাব্য মার্কারের তালিকা।</b> প্রতিটির জন্য মেসেজের কোড, হুবহু রূপ, অবস্থান, কাজ, প্রাসঙ্গিক প্রমাণ এবং সিদ্ধান্ত (রাখব, বাদ দেব বা অনিশ্চিত) লিখুন। এক মেসেজে দুটি মার্কার থাকলে দুটি সারি করুন। অনুমতি আছে এমন উদাহরণ দিয়ে তত্ত্বাবধায়কের সঙ্গে অনিশ্চিত সিদ্ধান্তগুলো যাচাই করুন।')}</p>
+<h3>${t('Decide whether to expand','মূল গবেষণার সিদ্ধান্ত')}</h3>
+<p>${t('Count usable excerpts, time spent, missed identifiers and unclear passages. Check coverage by language and by pair. If English is rare, recruit more pairs who usually chat in English and report that choice. Keep naturally mixed writing separate in comparisons. Six volunteers cannot represent all students.','কতটি অংশ ব্যবহারযোগ্য, কত সময় লেগেছে, পরিচয় প্রকাশ করে এমন তথ্য কতবার রয়ে গেছে এবং কতটি অংশ অস্পষ্ট তা দেখুন। ভাষা ও জোড়া অনুযায়ী নমুনা গুনুন। ইংরেজি কম থাকলে সাধারণত ইংরেজিতে চ্যাট করেন এমন আরও জোড়া নিন এবং পদ্ধতিতে তা উল্লেখ করুন। তুলনার সময় মিশ্র লেখা আলাদা রাখুন। ছয়জনের নমুনা থেকে সব শিক্ষার্থী সম্পর্কে সিদ্ধান্ত টানা যাবে না।')}</p>
+<h3>${t('Methodological reading','পদ্ধতিগত সহায়ক পাঠ')}</h3>
+<ul class="refs">
+<li>${link('https://www.ukri.org/councils/esrc/guidance-for-applicants/research-ethics-guidance/internet-mediated-research/','ESRC (2025) · Internet mediated research')} ${t('on online privacy and consent.','অনলাইন গোপনীয়তা ও সম্মতি বিষয়ে।')}</li>
+<li>${link('https://doi.org/10.13092/lo.84.3849','Ueberwasser &amp; Stark (2017) · What’s up, Switzerland?')} ${t('on collecting multilingual chats.','বহুভাষিক চ্যাট সংগ্রহ বিষয়ে।')}</li>
+<li>${link('https://doi.org/10.1177/1461445614557758','Fox Tree (2015) · Discourse markers in writing')} ${t('on markers in spontaneous writing.','স্বতঃস্ফূর্ত লেখায় মার্কারের ব্যবহার বিষয়ে।')}</li>
+<li>${link('https://pubmed.ncbi.nlm.nih.gov/42910137/','Afridi et al. (2026) · BanglaMix')} ${t('on labelling Bengali, Romanised Bengali and English in social media comments.','অনলাইন মন্তব্যে বাংলা, রোমান হরফে বাংলা ও ইংরেজি চিহ্নিত করা বিষয়ে।')}</li>
+</ul>
+</section>`;
+for(const input of document.querySelectorAll('[data-edit]')){
+ const id=input.dataset.edit;
+ input.value=values[lang][id]||'';
+ input.addEventListener('input',()=>{values[lang][id]=input.value; update();});
+}
+update();
+document.querySelector('#clear').onclick=()=>{values[lang]={};document.querySelectorAll('[data-edit]').forEach(el=>el.value='');update()};
+document.querySelectorAll('[data-copy]').forEach(button=>button.onclick=()=>copyText(button.dataset.copy));
+}
+function update(){
+ for(const el of document.querySelectorAll('[data-key]')){
+  const key=el.dataset.key;
+  const [,a,b]=items.find(([k])=>key===k);
+  const current=(values[lang][key]||'').trim();
+  el.textContent=current||'['+text(a,b)+']';el.classList.toggle('var',!current);
+ }
+}
+function announce(message){
+ const live=document.querySelector('#live');live.textContent=message;
+ clearTimeout(timer);timer=setTimeout(()=>live.textContent='',4500)
+}
+async function copyText(id){
+ const element=document.getElementById(id);
+ const content=element.innerText;
+ const pending=element.querySelector('.var');
+ const success=()=>announce(pending?text('Draft copied. Fill in the brackets before sharing.','খসড়া কপি হয়েছে। পাঠানোর আগে বন্ধনীর তথ্য পূরণ করুন।'):text('Copied','কপি হয়েছে'));
+ try{await navigator.clipboard.writeText(content);success()}
+ catch{
+  const sel=window.getSelection();const range=document.createRange();range.selectNodeContents(element);sel.removeAllRanges();sel.addRange(range);
+  try{if(document.execCommand('copy')){sel.removeAllRanges();success();return}}catch{}
+  announce(text('Text selected. Use your device’s Copy command.','লেখা নির্বাচন করা হয়েছে। ডিভাইসের কপি অপশন ব্যবহার করুন।'));
+ }
+}
+document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{if(lang!==b.dataset.lang){lang=b.dataset.lang;render();document.querySelector('#live').textContent=''}});
+document.querySelector('#print').onclick=()=>window.print();
+render();
+</script>
+</body>
+</html>
